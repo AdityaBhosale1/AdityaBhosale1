@@ -1,98 +1,130 @@
- <div align="center">
+  <div align="center">
 
 <img src="https://raw.githubusercontent.com/AdityaBhosale1/assets/main/Code%2C%20Learn%2C%20Build%2C%20Innovate.png" width="100%" alt="Code Learn Build Innovate Banner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;Data+Analytics+%26+Computer+Vision" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Intelligent+Solutions;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;Data+Analytics+%26+Computer+Vision" alt="Typing Animation" />
 
 <br/>
 
 <a href="https://github.com/AdityaBhosale1">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/aditya-bhosale-299568297/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 <a href="https://portfolio-lilac-ten-12.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel" alt="Portfolio" />
+<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel" />
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=AdityaBhosale1&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=AdityaBhosale1&label=PROFILE+VIEWS&color=0EA5E9&style=for-the-badge" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
 
-I'm a final-year B.Tech Computer Engineering student specializing in Artificial Intelligence and Machine Learning at **Sanjivani University**.
+# 👨‍💻 ABOUT ME
+
+### Building • Learning • Innovating
+
+</div>
+
+I'm a final-year **B.Tech Computer Engineering student** specializing in Artificial Intelligence and Machine Learning at **Sanjivani University**.
 
 - 💻 Interested in Software Development and Full Stack Development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
 - 📊 Interested in Data Analytics and Business Intelligence.
-- 🌱 Continuously learning new technologies.
 - 🚀 Building practical projects to solve real-world problems.
+- 🌱 Continuously learning and exploring emerging technologies.
 
 ---
 
-## 🛠️ Technical Skills
+<div align="center">
 
-### Programming Languages
+# ⚡ TECH STACK
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js" alt="Programming Languages" />
-</p>
+### Languages & Development
 
-### Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi" alt="Web Development" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,tailwind,fastapi" />
 
 ### Tools & Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite,arduino" alt="Developer Tools" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite,arduino" />
 
-**Other Skills**
+### Data & AI
 
-- Python, NumPy, Pandas, Matplotlib
-- Machine Learning and Computer Vision
-- Power BI, Tableau and Excel
-- SAP ABAP, REST APIs and OData
-- Database Management
+<img src="https://img.shields.io/badge/Machine_Learning-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Computer_Vision-0F172A?style=for-the-badge&logo=opencv&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=powerbi&logoColor=FACC15" />
+<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/SAP_ABAP-0F172A?style=for-the-badge&logo=sap&logoColor=38BDF8" />
+
+</div>
 
 ---
 
-## 💼 Featured Projects
+<div align="center">
+
+# 🚀 FEATURED PROJECTS
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌾 AgriMind-X
 
-**An Event-Triggered Constraint-Aware Framework for Multi-Agent Agricultural Decision Coordination and Dynamic Replanning.**
+**Multi-Agent Agricultural Decision Coordination**
 
-- AI-powered agricultural decision coordination.
-- Multi-agent decision-making and dynamic replanning.
+- AI-powered agricultural decision framework.
+- Multi-agent decision-making.
+- Event-triggered dynamic replanning.
 - Agricultural monitoring dashboard.
+
+<img src="https://img.shields.io/badge/AI%2FML-0F172A?style=flat-square&logo=python" />
+<img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react" />
+
+</td>
+<td width="50%" valign="top">
 
 ### 🧅 KandaPredict AI
 
-**An Onion Price Prediction and Early-Warning System for Farmers.**
+**Onion Price Prediction & Early-Warning System**
 
 - Onion price prediction.
-- Farmer-focused early-warning system.
+- Farmer-focused early warnings.
 - Web-based prediction platform.
 
-🔗 [Live Project](https://kanda-predict-ai.vercel.app/)
+<a href="https://kanda-predict-ai.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_PROJECT-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-🔗 [GitHub Repository](https://github.com/AdityaBhosale1/KandaPredict-AI)
+<a href="https://github.com/AdityaBhosale1/KandaPredict-AI">
+<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-111827?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🚗 AI Vehicle Defect Detection
 
-- AI-based vehicle surface defect detection.
-- YOLOv8 and OpenCV integration.
-- React and FastAPI application.
+- YOLOv8 and OpenCV.
+- Vehicle surface defect detection.
+- React + FastAPI application.
+- Inspection reports and history.
+
+<img src="https://img.shields.io/badge/YOLOv8-0F172A?style=flat-square" />
+<img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi" />
+
+</td>
+<td width="50%" valign="top">
 
 ### 📊 E-Commerce Sales Dashboard
 
@@ -100,68 +132,101 @@ I'm a final-year B.Tech Computer Engineering student specializing in Artificial 
 - Interactive Power BI dashboard.
 - Business insights and visualization.
 
+<img src="https://img.shields.io/badge/Power_BI-0F172A?style=flat-square&logo=powerbi" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 💧 IoT Smart Water Quality Monitoring
 
-- Water quality monitoring using IoT sensors.
+- IoT-based water quality monitoring.
 - pH, turbidity and TDS measurements.
-- Python-based analysis and ML prediction.
+- Python analysis and ML prediction.
+
+<img src="https://img.shields.io/badge/IoT-0F172A?style=flat-square&logo=arduino" />
+
+</td>
+<td width="50%" valign="top">
+
+### 💡 More Projects
+
+Explore my GitHub repositories to discover more experiments, applications and development work.
+
+<a href="https://github.com/AdityaBhosale1?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
-
-## 🏆 Achievements & Certifications
-
-- 🥇 **Tata Technologies Innovent** – Top 10 Finalist.
-- 🎓 **SAP Certified Associate – Back-End Developer – ABAP Cloud.**
-
----
-
-## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=AdityaBhosale1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+# 🏆 ACHIEVEMENTS & CERTIFICATIONS
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaBhosale1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://img.shields.io/badge/Tata_Technologies_Innovent-Top_10_Finalist-0F172A?style=for-the-badge&logo=trophy&logoColor=FACC15" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=AdityaBhosale1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://img.shields.io/badge/SAP-Certified_Associate-0F172A?style=for-the-badge&logo=sap&logoColor=38BDF8" />
+
+**SAP Certified Associate – Back-End Developer – ABAP Cloud**
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AdityaBhosale1/AdityaBhosale1/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+# 📊 GITHUB ANALYTICS
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AdityaBhosale1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaBhosale1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=AdityaBhosale1&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+<div align="center">
+
+# 🐍 CONTRIBUTION SNAKE
+
+<img src="https://raw.githubusercontent.com/AdityaBhosale1/AdityaBhosale1/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
+
+---
 
 <div align="center">
+
+# 🤝 LET'S CONNECT
 
 <a href="https://github.com/AdityaBhosale1">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github" />
 </a>
 <a href="https://www.linkedin.com/in/aditya-bhosale-299568297/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 <a href="https://portfolio-lilac-ten-12.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel" alt="Portfolio" />
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel" />
 </a>
 <a href="mailto:bhosaleaditya537@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" alt="Email" />
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail" />
 </a>
 
 <br/><br/>
 
-### 💡 Code • Learn • Build • Innovate
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=CODE+%E2%80%A2+LEARN+%E2%80%A2+BUILD+%E2%80%A2+INNOVATE" />
 
-**Thanks for visiting my profile!**
+### Thanks for visiting my profile! ⭐
 
 </div>
