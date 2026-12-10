@@ -1,3 +1,11 @@
+<div align="center">
+  <img
+    src="./assets/Code, Learn, Build, Innovate.png"
+    width="100%"
+    alt="AI and ML Developer Banner"
+  />
+</div>
+ 
  <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=220&section=header&text=ADITYA%20BHOSALE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=58&descSize=17" width="100%" />
