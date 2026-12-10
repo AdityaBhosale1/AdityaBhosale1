@@ -1,28 +1,24 @@
-<div align="center">
-  <img
-    src="./assets/Code, Learn, Build, Innovate.png"
-    width="100%"
-    alt="AI and ML Developer Banner"
-  />
-</div>
- 
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=220&section=header&text=ADITYA%20BHOSALE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=58&descSize=17" width="100%" />
+<img src="https://raw.githubusercontent.com/AdityaBhosale1/assets/main/Code%2C%20Learn%2C%20Build%2C%20Innovate.png" width="100%" alt="Code Learn Build Innovate Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;Data+Analytics+%26+Computer+Vision" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;Data+Analytics+%26+Computer+Vision" alt="Typing Animation" />
 
 <br/>
 
 <a href="https://github.com/AdityaBhosale1">
-<img src="https://img.shields.io/badge/GitHub-AdityaBhosale1-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/aditya-bhosale-299568297/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
 </a>
 <a href="https://portfolio-lilac-ten-12.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel" />
+<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel" alt="Portfolio" />
 </a>
+
+<img src="https://komarev.com/ghpvc/?username=AdityaBhosale1&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
@@ -30,17 +26,13 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Aditya Bhosale**, a final-year B.Tech Computer Engineering student specializing in Artificial Intelligence and Machine Learning at Sanjivani University, Maharashtra, India.
+I'm a final-year B.Tech Computer Engineering student specializing in Artificial Intelligence and Machine Learning at **Sanjivani University**.
 
-I'm passionate about building practical software solutions, intelligent applications and data-driven systems.
-
-- 🎓 Final-Year B.Tech Computer Engineering Student (AI & ML)
-- 💻 Interested in Full-Stack Software Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 📊 Interested in Data Analytics and Business Intelligence
-- 👁️ Working with Computer Vision and Image Processing
-- 🌱 Building AI-powered real-world applications
-- 🎯 Focused on continuous learning and problem-solving
+- 💻 Interested in Software Development and Full Stack Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🌱 Continuously learning new technologies.
+- 🚀 Building practical projects to solve real-world problems.
 
 ---
 
@@ -49,159 +41,101 @@ I'm passionate about building practical software solutions, intelligent applicat
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,java,js" alt="Programming Languages" />
 </p>
 
-### Frameworks & Development
+### Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,fastapi,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi" alt="Web Development" />
 </p>
 
-### AI, ML & Data Analytics
+### Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=opencv" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite,arduino" alt="Developer Tools" />
 </p>
 
-<p>
-<img src="https://img.shields.io/badge/Machine%20Learning-102A43?style=flat&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white" />
-</p>
+**Other Skills**
 
-### Databases & Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman" />
-</p>
-
-**Additional Technologies:** SAP ABAP, SAP ABAP Cloud, REST APIs, OData, Excel.
+- Python, NumPy, Pandas, Matplotlib
+- Machine Learning and Computer Vision
+- Power BI, Tableau and Excel
+- SAP ABAP, REST APIs and OData
+- Database Management
 
 ---
 
-## 🚀 Featured Projects
+## 💼 Featured Projects
 
-### 🌾 1. AgriMind-X
+### 🌾 AgriMind-X
 
 **An Event-Triggered Constraint-Aware Framework for Multi-Agent Agricultural Decision Coordination and Dynamic Replanning.**
 
-- Multi-agent agricultural decision coordination.
-- Event-triggered dynamic replanning.
-- Constraint-aware decision framework.
-- Smart farming insights and monitoring.
+- AI-powered agricultural decision coordination.
+- Multi-agent decision-making and dynamic replanning.
+- Agricultural monitoring dashboard.
 
-`React` `AI/ML` `IoT` `Python`
+### 🧅 KandaPredict AI
 
-*Team Project | Currently in Development*
+**An Onion Price Prediction and Early-Warning System for Farmers.**
 
----
+- Onion price prediction.
+- Farmer-focused early-warning system.
+- Web-based prediction platform.
 
-### 🧅 2. KandaPredict AI
+🔗 [Live Project](https://kanda-predict-ai.vercel.app/)
 
-**Onion Price Prediction and Early-Warning System for Farmers**
+🔗 [GitHub Repository](https://github.com/AdityaBhosale1/KandaPredict-AI)
 
-- Machine learning-based onion price prediction.
-- Farmer-oriented market price insights.
-- Early-warning and decision support system.
-- Web-based platform for farmers.
+### 🚗 AI Vehicle Defect Detection
 
-`Python` `Machine Learning` `FastAPI` `Vercel`
-
-🔗 [Live Project](https://kanda-predict-ai.vercel.app/) | [GitHub Repository](https://github.com/AdityaBhosale1/KandaPredict-AI)
-
----
-
-### 🚗 3. AI Vehicle Defect Detection
-
-**AI-Powered Vehicle Inspection and Defect Detection System**
-
-- AI-powered vehicle surface defect detection.
-- Live camera and image upload support.
+- AI-based vehicle surface defect detection.
 - YOLOv8 and OpenCV integration.
-- Defect confidence and severity analysis.
-- Inspection reports and history management.
+- React and FastAPI application.
 
-`React` `FastAPI` `Python` `YOLOv8` `OpenCV` `SQLite`
+### 📊 E-Commerce Sales Dashboard
 
----
+- Sales performance analysis.
+- Interactive Power BI dashboard.
+- Business insights and visualization.
 
-### 📊 4. E-Commerce Sales Dashboard
+### 💧 IoT Smart Water Quality Monitoring
 
-**Interactive Business Intelligence Dashboard**
-
-- Interactive sales performance visualization.
-- Category-wise and regional sales analysis.
-- KPI monitoring and business insights.
-- Data analysis using Power BI.
-
-`Power BI` `DAX` `Excel` `Data Analytics`
-
----
-
-### 💧 5. IoT Smart Water Quality Monitoring
-
-**IoT-Based Water Quality Monitoring and Prediction**
-
-- Real-time water quality monitoring.
+- Water quality monitoring using IoT sensors.
 - pH, turbidity and TDS measurements.
-- Arduino and Python integration.
-- Machine learning-based prediction.
-
-`Arduino` `Python` `IoT` `Machine Learning`
+- Python-based analysis and ML prediction.
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Certifications
+
+- 🥇 **Tata Technologies Innovent** – Top 10 Finalist.
+- 🎓 **SAP Certified Associate – Back-End Developer – ABAP Cloud.**
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TATA%20TECHNOLOGIES-INNOVENT-00599C?style=for-the-badge" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=AdityaBhosale1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
 
-### 🥇 Tata Technologies Innovent – Top 10 Finalist
-
-Recognized among the **Top 10 Finalists** in Tata Technologies Innovent.
-
-</div>
-
----
-
-## 📜 Certifications
-
-### SAP Certified Associate – Back-End Developer – ABAP Cloud
-
-- **Certification:** SAP Certified Associate
-- **Technology:** ABAP Cloud
-- **Issued:** March 2026
-- **Valid Through:** March 2027
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AdityaBhosale1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaBhosale1&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaBhosale1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=AdityaBhosale1&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=AdityaBhosale1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaBhosale1&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://raw.githubusercontent.com/AdityaBhosale1/AdityaBhosale1/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
 
@@ -211,32 +145,23 @@ Recognized among the **Top 10 Finalists** in Tata Technologies Innovent.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/aditya-bhosale-299568297/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://portfolio-lilac-ten-12.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel" />
-</a>
-
-<a href="mailto:bhosaleaditya537@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
 <a href="https://github.com/AdityaBhosale1">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/aditya-bhosale-299568297/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+</a>
+<a href="https://portfolio-lilac-ten-12.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel" alt="Portfolio" />
+</a>
+<a href="mailto:bhosaleaditya537@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" alt="Email" />
 </a>
 
-</div>
+<br/><br/>
 
----
+### 💡 Code • Learn • Build • Innovate
 
-<div align="center">
-
-### 💡 My Developer Philosophy
-
-**Code. Learn. Build. Innovate. Repeat.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%" />
+**Thanks for visiting my profile!**
 
 </div>
